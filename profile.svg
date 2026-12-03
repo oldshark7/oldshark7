@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="388" viewBox="0 0 880 388" role="img" aria-labelledby="title desc">
+  <title id="title">oldshark7 — Developer profile</title>
+  <desc id="desc">A dark terminal profile with ASCII shark art, software development, UI/UX, and technology stack.</desc>
+  <rect x="1" y="1" width="878" height="386" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M13 1H867Q879 1 879 13V43H1V13Q1 1 13 1Z" fill="#161b22"/>
+  <path d="M1 43H879" stroke="#30363d"/>
+  <circle cx="23" cy="22" r="5" fill="#f85149"/><circle cx="41" cy="22" r="5" fill="#d29922"/><circle cx="59" cy="22" r="5" fill="#3fb950"/>
+  <g font-family="monospace" font-size="13">
+    <text x="440" y="26" fill="#8b949e" text-anchor="middle">oldshark7@github: ~</text>
+    <text x="24" y="70" fill="#7ee787">~ $ <tspan fill="#e6edf3">neofetch --profile</tspan></text>
+    <g fill="#79c0ff" font-size="13" xml:space="preserve">
+      <text x="24" y="121">                /\</text>
+      <text x="24" y="137">       ________/  \____</text>
+      <text x="24" y="153">  ____/                \___          /|</text>
+      <text x="24" y="169"> /  o                      `---.____/ |</text>
+      <text x="24" y="185">&lt;    ____                         __  |</text>
+      <text x="24" y="201"> \__/    `--._________________.--'  \ |</text>
+      <text x="24" y="217">                                     \|</text>
+    </g>
+    <text x="176" y="255" font-size="20" font-weight="bold" text-anchor="middle" fill="#e6edf3">O L D S H A R K 7</text>
+    <text x="176" y="278" text-anchor="middle" font-size="12" fill="#8b949e">design. develop. iterate.</text>
+    <path d="M360 95V320" stroke="#21262d"/>
+    <text x="386" y="111" font-size="17" font-weight="bold" fill="#7ee787">oldshark7<tspan fill="#8b949e">@</tspan><tspan fill="#79c0ff">github</tspan></text>
+    <path d="M386 123H850" stroke="#30363d"/>
+    <g fill="#e6edf3">
+      <text x="386" y="145"><tspan fill="#d2a8ff">Location     </tspan><tspan x="507">Indonesia</tspan></text>
+      <text x="386" y="167"><tspan fill="#d2a8ff">Focus        </tspan><tspan x="507">UI/UX &amp; Software Development</tspan></text>
+      <text x="386" y="189"><tspan fill="#d2a8ff">Frontend     </tspan><tspan x="507">React, Next.js, TypeScript, Tailwind CSS</tspan></text>
+      <text x="386" y="211"><tspan fill="#d2a8ff">Backend      </tspan><tspan x="507">Laravel, PHP, Node.js</tspan></text>
+      <text x="386" y="233"><tspan fill="#d2a8ff">Database     </tspan><tspan x="507">PostgreSQL, MySQL</tspan></text>
+      <text x="386" y="255"><tspan fill="#d2a8ff">Tools        </tspan><tspan x="507">Figma, Git, Docker</tspan></text>
+      <text x="386" y="277"><tspan fill="#d2a8ff">Interests    </tspan><tspan x="507">Product design, AI &amp; automation</tspan></text>
+      <text x="386" y="299"><tspan fill="#d2a8ff">Status       </tspan><tspan x="507" fill="#7ee787">Always learning, always building.</tspan></text>
+    </g>
+    <g transform="translate(386 314)"><rect width="18" height="11" rx="2" fill="#f85149"/><rect x="23" width="18" height="11" rx="2" fill="#d29922"/><rect x="46" width="18" height="11" rx="2" fill="#7ee787"/><rect x="69" width="18" height="11" rx="2" fill="#79c0ff"/><rect x="92" width="18" height="11" rx="2" fill="#d2a8ff"/><rect x="115" width="18" height="11" rx="2" fill="#e6edf3"/></g>
+    <path d="M24 338H856" stroke="#21262d"/>
+    <text x="24" y="363" fill="#7ee787">~ $ <tspan fill="#e6edf3">echo "Make it useful. Make it simple."</tspan><tspan fill="#7ee787"> _</tspan></text>
+  </g>
+</svg>
