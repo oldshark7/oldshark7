@@ -1,16 +1,16 @@
-## Hi there 👋
 
-<!--
-**oldshark7/oldshark7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="./profile.svg" width="100%" alt="oldshark7 — terminal developer profile" />
+</div>
 
-Here are some ideas to get you started:
+### About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building digital products at the intersection of design and technology — from intuitive interfaces to functional web applications and automation.
+
+### Tech stack
+
+[![My Skills](https://skillicons.dev/icons?i=figma,html,css,js,ts,react,nextjs,tailwind,php,laravel,nodejs,postgres,mysql,docker,git,github&perline=8)](https://skillicons.dev)
+
+### Find me
+
+[GitHub](https://github.com/oldshark7)
