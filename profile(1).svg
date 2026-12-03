@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="395" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">oldshark7@github: ~/profile</title><desc id="desc">Terminal profile with ASCII shark, IT project management and technical background.</desc>
+<rect x="1" y="1" width="898" height="393" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path d="M13 1H887Q899 1 899 13V44H1V13Q1 1 13 1Z" fill="#161b22"/>
+<path d="M1 44H899" stroke="#30363d"/>
+<circle cx="23" cy="22" r="5" fill="#f85149"/><circle cx="41" cy="22" r="5" fill="#d29922"/><circle cx="59" cy="22" r="5" fill="#3fb950"/>
+<g font-family="monospace">
+<text x="450" y="27" fill="#8b949e" font-size="13" font-weight="normal" text-anchor="middle">oldshark7@github: ~/profile</text>
+<text x="25" y="73" fill="#7ee787" font-size="15" font-weight="bold" text-anchor="start">~ $</text>
+<text x="66" y="73" fill="#e6edf3" font-size="15" font-weight="normal" text-anchor="start">whoami --verbose</text>
+<text x="24" y="126" fill="#79c0ff" font-size="13" font-weight="normal" text-anchor="start" xml:space="preserve">               /\</text>
+<text x="24" y="143" fill="#79c0ff" font-size="13" font-weight="normal" text-anchor="start" xml:space="preserve">      ________/  \____</text>
+<text x="24" y="160" fill="#79c0ff" font-size="13" font-weight="normal" text-anchor="start" xml:space="preserve"> ____/                \___         /|</text>
+<text x="24" y="177" fill="#79c0ff" font-size="13" font-weight="normal" text-anchor="start" xml:space="preserve">/  o                      `--.____/ |</text>
+<text x="24" y="194" fill="#79c0ff" font-size="13" font-weight="normal" text-anchor="start" xml:space="preserve">&lt;   ____                        __  |</text>
+<text x="24" y="211" fill="#79c0ff" font-size="13" font-weight="normal" text-anchor="start" xml:space="preserve">\__/    `--.________________.--\   |</text>
+<text x="24" y="228" fill="#79c0ff" font-size="13" font-weight="normal" text-anchor="start" xml:space="preserve">                                 \  |</text>
+<text x="24" y="245" fill="#79c0ff" font-size="13" font-weight="normal" text-anchor="start" xml:space="preserve">                                  \|</text>
+<text x="171" y="287" fill="#e6edf3" font-size="19" font-weight="bold" text-anchor="middle">O L D S H A R K 7</text>
+<text x="171" y="309" fill="#8b949e" font-size="13" font-weight="normal" text-anchor="middle">plan. build. deliver.</text>
+<path d="M338 101V337" stroke="#30363d"/>
+<text x="360" y="118" fill="#7ee787" font-size="20" font-weight="bold" text-anchor="start">oldshark7@github</text>
+<path d="M360 131H875" stroke="#30363d"/>
+<text x="360" y="155" fill="#d2a8ff" font-size="14" font-weight="bold" text-anchor="start">Role</text>
+<text x="485" y="155" fill="#e6edf3" font-size="14" font-weight="normal" text-anchor="start">IT Project Management</text>
+<text x="360" y="182" fill="#d2a8ff" font-size="14" font-weight="bold" text-anchor="start">Focus</text>
+<text x="485" y="182" fill="#e6edf3" font-size="14" font-weight="normal" text-anchor="start">Software Project Delivery</text>
+<text x="360" y="209" fill="#d2a8ff" font-size="14" font-weight="bold" text-anchor="start">Core</text>
+<text x="485" y="209" fill="#e6edf3" font-size="14" font-weight="normal" text-anchor="start">Planning, Coordination, Tracking</text>
+<text x="360" y="236" fill="#d2a8ff" font-size="14" font-weight="bold" text-anchor="start">People</text>
+<text x="485" y="236" fill="#e6edf3" font-size="14" font-weight="normal" text-anchor="start">Stakeholder &amp; Team Communication</text>
+<text x="360" y="263" fill="#d2a8ff" font-size="14" font-weight="bold" text-anchor="start">Background</text>
+<text x="485" y="263" fill="#e6edf3" font-size="14" font-weight="normal" text-anchor="start">Information Systems</text>
+<text x="360" y="290" fill="#d2a8ff" font-size="14" font-weight="bold" text-anchor="start">Domains</text>
+<text x="485" y="290" fill="#e6edf3" font-size="14" font-weight="normal" text-anchor="start">Frontend, Cloud Computing, ERP</text>
+<text x="360" y="317" fill="#d2a8ff" font-size="14" font-weight="bold" text-anchor="start">Location</text>
+<text x="485" y="317" fill="#e6edf3" font-size="14" font-weight="normal" text-anchor="start">Jakarta, Indonesia</text>
+<path d="M25 352H875" stroke="#30363d"/>
+<text x="25" y="378" fill="#7ee787" font-size="14" font-weight="bold" text-anchor="start">~ $</text>
+<text x="66" y="378" fill="#8b949e" font-size="14" font-weight="normal" text-anchor="start">echo "Bridging business, people, and technology."</text>
+</g></svg>

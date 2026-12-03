@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="445" viewBox="0 0 900 445" role="img" aria-labelledby="title desc">
+<title id="title">oldshark7@github: ~/experience</title><desc id="desc">Career timeline and technical skills based on the provided resume.</desc>
+<rect x="1" y="1" width="898" height="443" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path d="M13 1H887Q899 1 899 13V44H1V13Q1 1 13 1Z" fill="#161b22"/>
+<path d="M1 44H899" stroke="#30363d"/>
+<circle cx="23" cy="22" r="5" fill="#f85149"/><circle cx="41" cy="22" r="5" fill="#d29922"/><circle cx="59" cy="22" r="5" fill="#3fb950"/>
+<g font-family="monospace">
+<text x="450" y="27" fill="#8b949e" font-size="13" font-weight="normal" text-anchor="middle">oldshark7@github: ~/experience</text>
+<text x="25" y="73" fill="#7ee787" font-size="15" font-weight="bold" text-anchor="start">~ $</text>
+<text x="66" y="73" fill="#e6edf3" font-size="15" font-weight="normal" text-anchor="start">cat experience.log &amp;&amp; cat skills.json</text>
+<text x="25" y="111" fill="#7ee787" font-size="15" font-weight="bold" text-anchor="start">01 / EXPERIENCE</text>
+<text x="470" y="111" fill="#7ee787" font-size="15" font-weight="bold" text-anchor="start">02 / CAPABILITIES</text>
+<path d="M25 123H430" stroke="#30363d"/>
+<path d="M470 123H875" stroke="#30363d"/>
+<path d="M450 100V365" stroke="#30363d"/>
+<text x="25" y="146" fill="#e3b341" font-size="11" font-weight="normal" text-anchor="start">Sep 2025 - Present</text>
+<text x="25" y="164" fill="#e6edf3" font-size="14" font-weight="bold" text-anchor="start">Project Manager</text>
+<text x="25" y="180" fill="#8b949e" font-size="12" font-weight="normal" text-anchor="start">PT Pengembang Sistem Manajemen</text>
+<text x="25" y="203" fill="#e3b341" font-size="11" font-weight="normal" text-anchor="start">2022 - 2024</text>
+<text x="25" y="221" fill="#e6edf3" font-size="14" font-weight="bold" text-anchor="start">Chief Technology Officer</text>
+<text x="25" y="237" fill="#8b949e" font-size="12" font-weight="normal" text-anchor="start">Little Steps | BTP Incubation</text>
+<text x="25" y="260" fill="#e3b341" font-size="11" font-weight="normal" text-anchor="start">Dec 2023 - May 2025</text>
+<text x="25" y="278" fill="#e6edf3" font-size="14" font-weight="bold" text-anchor="start">Project Manager, Web Division</text>
+<text x="25" y="294" fill="#8b949e" font-size="12" font-weight="normal" text-anchor="start">Central Computer Improvement</text>
+<text x="25" y="317" fill="#e3b341" font-size="11" font-weight="normal" text-anchor="start">Aug 2024 - May 2025</text>
+<text x="25" y="335" fill="#e6edf3" font-size="14" font-weight="bold" text-anchor="start">OOP Practicum Assistant</text>
+<text x="25" y="351" fill="#8b949e" font-size="12" font-weight="normal" text-anchor="start">EAD Laboratory</text>
+<text x="470" y="146" fill="#d2a8ff" font-size="14" font-weight="bold" text-anchor="start">Project Management</text>
+<text x="470" y="166" fill="#e6edf3" font-size="13" font-weight="normal" text-anchor="start">Project planning &amp; coordination</text>
+<text x="470" y="185" fill="#e6edf3" font-size="13" font-weight="normal" text-anchor="start">Progress monitoring, task tracking</text>
+<text x="470" y="204" fill="#e6edf3" font-size="13" font-weight="normal" text-anchor="start">Stakeholder communication &amp; docs</text>
+<text x="470" y="232" fill="#d2a8ff" font-size="14" font-weight="bold" text-anchor="start">Technical</text>
+<text x="470" y="252" fill="#e6edf3" font-size="13" font-weight="normal" text-anchor="start">HTML, CSS, JavaScript, Python</text>
+<text x="470" y="271" fill="#e6edf3" font-size="13" font-weight="normal" text-anchor="start">Database fundamentals, GCP, ERP/Odoo</text>
+<text x="470" y="299" fill="#d2a8ff" font-size="14" font-weight="bold" text-anchor="start">Tools</text>
+<text x="470" y="319" fill="#e6edf3" font-size="13" font-weight="normal" text-anchor="start">Figma, Canva, Google Workspace</text>
+<path d="M25 377H875" stroke="#30363d"/>
+<text x="25" y="400" fill="#79c0ff" font-size="13" font-weight="bold" text-anchor="start">EDU</text>
+<text x="90" y="400" fill="#e6edf3" font-size="13" font-weight="normal" text-anchor="start">Information Systems / Telkom University</text>
+<text x="25" y="423" fill="#79c0ff" font-size="13" font-weight="bold" text-anchor="start">TRAIN</text>
+<text x="90" y="423" fill="#e6edf3" font-size="13" font-weight="normal" text-anchor="start">Bangkit 2024 / Cloud Computing  |  ERP &amp; Odoo Study Group</text>
+</g></svg>
