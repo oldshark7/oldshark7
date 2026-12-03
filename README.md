@@ -1,16 +1,12 @@
-
 <div align="center">
-  <img src="./profile.svg" width="100%" alt="oldshark7 — terminal developer profile" />
+  <img src="./profile(1).svg" width="100%" alt="My Profile" />
 </div>
 
-### About me
+<div align="center">
+  <img src="./experience.svg" width="100%" alt="Experience and Skills" />
+</div>
 
-I enjoy building digital products at the intersection of design and technology — from intuitive interfaces to functional web applications and automation.
+### Connect
 
-### Tech stack
-
-[![My Skills](https://skillicons.dev/icons?i=figma,html,css,js,ts,react,nextjs,tailwind,php,laravel,nodejs,postgres,mysql,docker,git,github&perline=8)](https://skillicons.dev)
-
-### Find me
-
-[GitHub](https://github.com/oldshark7)
+[GitHub](https://github.com/oldshark7) ·
+[LinkedIn](https://www.linkedin.com/in/abid-naufal-rafif-15627a247/)
